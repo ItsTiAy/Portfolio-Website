@@ -7,10 +7,8 @@ import { inputManager } from "./inputManager.ts";
 import "./animate.ts";
 import "./styles/reset.css";
 import "./styles/style.css";
-import "./styles/custom_icons.css";
 import { loadData } from "./loadData.ts";
 import { loadSplash } from "./loadSplash.ts";
-import "devicon/devicon.min.css";
 
 // --- Set copyright date
 

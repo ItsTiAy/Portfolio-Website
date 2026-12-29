@@ -63,10 +63,11 @@
   },
   {
     "id": 8,
-    "title": "Portfolio Website V1",
-    "description": "The original version of this website. Created using Next.js and Tailwind css. The website also allows you to view and play some of the game projects that I have created.",
+    "title": "Portfolio Website 1.0",
+    "description": "The original version of this website. Created using Next.js and Tailwind CSS. The website also allowed you to view and play some of the game projects that I have created.",
     "playable": "",
-    "source": "https://github.com/ItsTiAy/Portfolio-Website"
+    "source": "https://github.com/ItsTiAy/Portfolio-Website",
+    "imgSource": "/images/portfolio-website-1.png"
   },
   {
     "id": 9,
@@ -78,7 +79,7 @@
   {
     "id": 10,
     "title": "An AI-Enabled Top-Down Shooter Game",
-    "description": "A game based on the minigame 'Tanks' from Wii Play created as a final year university project made using the Unity game engine.",
+    "description": "A game based on the mini-game 'Tanks' from Wii Play created as a final year university project made using the Unity game engine.",
     "playable": "https://tiay.itch.io/ai-enabled-top-down-shooter",
     "source": "https://github.com/ItsTiAy/Final-Year-Project",
     "imgSource": "/images/top_down_shooter.png"
@@ -86,7 +87,7 @@
   {
     "id": 11,
     "title": "Advent of Code 2024",
-    "description": "An advent callender of programming puzzles to be completed for each day of December up to Christmas. Written in ColdFusion Lucee.",
+    "description": "An advent calendar of programming puzzles to be completed for each day of December up to Christmas. Written in ColdFusion Lucee.",
     "playable": "",
     "source": "https://github.com/ItsTiAy/Advent-of-Code-2024",
     "imgSource": "/images/advent_of_code.png"
@@ -94,17 +95,17 @@
   {
     "id": 12,
     "title": "Advent of Code 2025",
-    "description": "An advent callender of programming puzzles to be completed for each day of December up to Christmas. Written in F#.",
+    "description": "An advent calendar of programming puzzles to be completed for the first 12 days of December. Written in F#.",
     "playable": "",
     "source": "https://github.com/ItsTiAy/Advent-of-Code-2025",
     "imgSource": "/images/advent_of_code.png"
   },
   {
     "id": 13,
-    "title": "Portfolio Website V2",
+    "title": "Portfolio Website 2.0",
     "description": "This very site right now.",
     "playable": "",
-    "source": ""
+    "source": "https://github.com/ItsTiAy/Portfolio-Website"
   },
   {
     "id": 14,
@@ -113,5 +114,13 @@
     "playable": "https://tiay.itch.io/rave-robber",
     "source": "",
     "imgSource": "/images/rave_robber.png"
+  },
+  {
+    "id": 15,
+    "title": "Advent of Code 2026",
+    "description": "An advent calendar of programming puzzles to be completed for the first 12 days of December. Written in Rust.",
+    "playable": "",
+    "source": "https://github.com/ItsTiAy/Advent-of-Code-2026",
+    "imgSource": "/images/advent_of_code.png"
   }
 ]
