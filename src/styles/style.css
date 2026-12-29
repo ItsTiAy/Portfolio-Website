@@ -81,11 +81,6 @@ h4 {
   font-size: 1.25rem;
 }
 
-h5 {
-  font-family: var(--title-font);
-  font-size: 1rem;
-}
-
 header {
   --row-gap: 0.5rem;
 
@@ -263,6 +258,8 @@ iconify-icon {
   gap: 0.5rem;
 
   .date {
+    font-family: var(--title-font);
+    font-size: 1rem;
     font-style: italic;
   }
 }
