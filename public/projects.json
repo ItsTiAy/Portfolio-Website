@@ -66,7 +66,7 @@
     "title": "Portfolio Website 1.0",
     "description": "The original version of this website. Created using Next.js and Tailwind CSS. The website also allowed you to view and play some of the game projects that I have created.",
     "playable": "",
-    "source": "https://github.com/ItsTiAy/Portfolio-Website",
+    "source": "https://github.com/ItsTiAy/Portfolio-Website/tree/v1.0.0",
     "imgSource": "/images/portfolio-website-1.png"
   },
   {
